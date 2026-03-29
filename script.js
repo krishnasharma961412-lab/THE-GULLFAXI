@@ -124,7 +124,7 @@ const chatMessages = document.getElementById('chatMessages');
 const chatInput = document.getElementById('chatInput');
 const chatSendBtn = document.getElementById('chatSendBtn');
 
-const WEBHOOK_URL = "http://localhost:5678/webhook/d79a9aaf-49cb-4475-93c8-6ade408518f5";
+const WEBHOOK_URL = "https://gullfaxi.app.n8n.cloud/webhook/c0e22557-32b9-4811-b423-1956296ae8d3";
 
 // Session history for the webhook
 let messageHistory = [];
