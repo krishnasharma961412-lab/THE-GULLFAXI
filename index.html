@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>THE GULLFAXI — Business Registration & Legal Services</title>
+    <meta name="description" content="India's #1 Business Registration Platform. Register Private Limited, LLP, GST, and more in just 7 days.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN + Config -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind-config.js"></script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body class="bg-rays relative">
+
+<nav class="fixed z-[100] top-4 md:top-6 w-full px-4 md:px-0 nav-animate" role="navigation" aria-label="Main navigation">
+    <div class="mx-auto flex items-center justify-between card rounded-theme-xl p-3 h-fit relative nav-inner bg-white/95 backdrop-blur-md shadow-lg border border-slate-100">
+        <a href="#home" class="cursor-pointer font-bold shrink-0 ml-2 md:ml-4">
+            <h2 class="text-[22px] font-bold tracking-tight text-navy whitespace-nowrap">THE GULLFAXI</h2>
+        </a>
+        
+        <!-- Desktop Links -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 hidden lg:flex gap-8 items-center">
+            <div class="nav-link"><a href="#home" class="link-underline text-[15px] font-medium text-navy/80 hover:text-primary transition-colors">Home</a></div>
+            <div class="nav-link"><a href="#services" class="link-underline text-[15px] font-medium text-navy/80 hover:text-primary transition-colors">Services</a></div>
+            <div class="nav-link"><a href="#pricing" class="link-underline text-[15px] font-medium text-navy/80 hover:text-primary transition-colors">Pricing</a></div>
+            <div class="nav-link"><a href="#faq" class="link-underline text-[15px] font-medium text-navy/80 hover:text-primary transition-colors">FAQ</a></div>
+        </div>
+        
+        <!-- Right side CTA and Mobile Toggle -->
+        <div class="flex items-center gap-2 mr-1 md:mr-2">
+            <a href="#contact" class="hidden sm:inline-flex bg-gradient-to-r from-primary to-orange-500 hover:to-orange-600 rounded-xl px-6 py-2.5 text-[15px] font-bold text-white shadow-md shadow-orange-500/20 hover:-translate-y-0.5 transition-all whitespace-nowrap">Free Consultation</a>
+            <button id="mobileMenuBtn" class="lg:hidden p-2 text-navy hover:text-primary transition-colors rounded-lg bg-slate-50 border border-slate-100">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+            </button>
+        </div>
+    </div>
+    
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="absolute top-[80px] left-4 right-4 bg-white/95 backdrop-blur-xl rounded-2xl shadow-2xl border border-slate-100 p-5 flex flex-col gap-4 transform -translate-y-4 opacity-0 pointer-events-none transition-all duration-300 origin-top">
+        <a href="#home" class="mobile-link text-lg font-semibold text-navy hover:text-primary p-2 border-b border-slate-50">Home</a>
+        <a href="#services" class="mobile-link text-lg font-semibold text-navy hover:text-primary p-2 border-b border-slate-50">Services</a>
+        <a href="#pricing" class="mobile-link text-lg font-semibold text-navy hover:text-primary p-2 border-b border-slate-50">Pricing</a>
+        <a href="#faq" class="mobile-link text-lg font-semibold text-navy hover:text-primary p-2 border-b border-slate-50">FAQ</a>
+        <a href="#contact" class="mobile-link bg-gradient-to-r from-primary to-orange-500 text-white text-center font-bold rounded-xl py-3 mt-2">Free Consultation</a>
+    </div>
+</nav>
+
+<!-- ===== HERO SECTION ===== -->
+<section id="home" class="relative w-full pt-36 pb-10 md:pt-44 md:pb-16 z-10">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col items-center text-center">
+        <div class="reveal badge card text-navy mb-6">
+            <span>🏆</span>
+            <span>India's #1 Platform</span>
+        </div>
+        <h1 class="reveal reveal-delay-1 text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-medium text-navy leading-tight tracking-tight mb-4" style="font-kerning:none">
+            Register Your Business<br class="hidden sm:block"> in Just 7 Days
+        </h1>
+        <p class="reveal reveal-delay-2 text-base sm:text-lg text-navy/60 max-w-2xl mb-8 leading-relaxed">
+            Experience a truly no‑headache, end‑to‑end business registration process. We handle the complexities so you can focus on growing your dream.
+        </p>
+        <div class="reveal reveal-delay-3 flex flex-wrap gap-4 justify-center mb-16">
+            <a href="#contact" class="btn-primary rounded-theme-lg px-8 py-3.5 text-base font-medium">Free Consultation</a>
+            <a href="#services" class="btn-outline rounded-theme-lg px-8 py-3.5 text-base font-medium">View Services</a>
+        </div>
+        <!-- Dashboard Mockup Image -->
+        <div class="reveal w-full max-w-5xl">
+            <div class="card overflow-hidden mockup-shadow">
+                <img src="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ARen06TlfTqMt2QxPBi0cJVWVM/a-professional-business-registration-pla-1774707036306-986705a7.png" 
+                     alt="THE GULLFAXI Dashboard" 
+                     class="w-full h-auto"
+                     onerror="this.parentElement.style.display='none'">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== METRICS / OUR IMPACT ===== -->
+<section id="metrics" class="relative py-20 w-full z-10">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col gap-6">
+        <div class="flex flex-col md:flex-row gap-3 md:gap-16 md:items-end mb-2">
+            <div class="w-full md:w-3/5 flex flex-col gap-3">
+                <h2 class="reveal text-4xl sm:text-5xl md:text-6xl font-medium text-navy">Our Impact</h2>
+                <p class="reveal reveal-delay-1 text-lg text-navy/60">Driving business growth through professional compliance.</p>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-4">
+            <!-- Card 1 -->
+            <div class="reveal min-h-[280px]">
+                <div class="relative h-full card rounded-theme-xl p-6 flex flex-col justify-between gap-4">
+                    <div class="flex flex-col">
+                        <h3 class="text-6xl md:text-5xl lg:text-6xl font-medium text-navy">10,000+</h3>
+                        <p class="text-xl md:text-lg text-navy/70">Verified Reviews</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100">
+                        <div class="flex flex-col gap-3 mt-1">
+                            <div class="flex items-start gap-3">
+                                <div class="h-6 w-6 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-base text-navy/70">4.6/5 on Google</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="h-6 w-6 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-base text-navy/70">Trusted by thousands</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="reveal reveal-delay-1 min-h-[280px]">
+                <div class="relative h-full card rounded-theme-xl p-6 flex flex-col justify-between gap-4">
+                    <div class="flex flex-col">
+                        <h3 class="text-6xl md:text-5xl lg:text-6xl font-medium text-navy">500+</h3>
+                        <p class="text-xl md:text-lg text-navy/70">MCA Experts</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100">
+                        <div class="flex flex-col gap-3 mt-1">
+                            <div class="flex items-start gap-3">
+                                <div class="h-6 w-6 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-base text-navy/70">Certified professionals</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="h-6 w-6 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-base text-navy/70">Expert guidance</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="reveal reveal-delay-2 min-h-[280px]">
+                <div class="relative h-full card rounded-theme-xl p-6 flex flex-col justify-between gap-4">
+                    <div class="flex flex-col">
+                        <h3 class="text-6xl md:text-5xl lg:text-6xl font-medium text-navy">25,000+</h3>
+                        <p class="text-xl md:text-lg text-navy/70">Businesses Served</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100">
+                        <div class="flex flex-col gap-3 mt-1">
+                            <div class="flex items-start gap-3">
+                                <div class="h-6 w-6 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-base text-navy/70">Startups to SMEs</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="h-6 w-6 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-base text-navy/70">Pan-India reach</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="reveal reveal-delay-3 min-h-[280px]">
+                <div class="relative h-full card rounded-theme-xl p-6 flex flex-col justify-between gap-4">
+                    <div class="flex flex-col">
+                        <h3 class="text-6xl md:text-5xl lg:text-6xl font-medium text-navy">7 Days</h3>
+                        <p class="text-xl md:text-lg text-navy/70">Average Time</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100">
+                        <div class="flex flex-col gap-3 mt-1">
+                            <div class="flex items-start gap-3">
+                                <div class="h-6 w-6 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-base text-navy/70">Fast registration</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="h-6 w-6 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-base text-navy/70">Expert support</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SERVICES SECTION ===== -->
+<section id="services" class="relative py-20 w-full z-10">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col gap-6">
+        <div class="flex flex-col md:flex-row gap-3 md:gap-16 md:items-end mb-2">
+            <div class="w-full md:w-3/5 flex flex-col gap-3">
+                <h2 class="reveal text-4xl sm:text-5xl md:text-6xl font-medium text-navy">Services Offered</h2>
+                <p class="reveal reveal-delay-1 text-lg text-navy/60">50+ legal and business compliance services provided by experts.</p>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-4">
+            <!-- Service 1 -->
+            <div class="reveal">
+                <div class="card rounded-theme-xl p-6 h-full flex flex-col gap-3">
+                    <div class="h-12 w-12 bg-primary/10 rounded-theme flex items-center justify-center">
+                        <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16m14 0H5m14 0h2m-16 0H3m2-7h4m-4 4h4m6-4v.01M17 15.01v.01"/></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-navy">Company Registration</h3>
+                    <p class="text-base text-navy/60">Private Limited, LLP, and OPC setup.</p>
+                </div>
+            </div>
+            <!-- Service 2 -->
+            <div class="reveal reveal-delay-1">
+                <div class="card rounded-theme-xl p-6 h-full flex flex-col gap-3">
+                    <div class="h-12 w-12 bg-primary/10 rounded-theme flex items-center justify-center">
+                        <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 14l6-6m-5.5.5h.01m4.99 5h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-navy">GST Services</h3>
+                    <p class="text-base text-navy/60">Registration, filings, and returns.</p>
+                </div>
+            </div>
+            <!-- Service 3 -->
+            <div class="reveal reveal-delay-2">
+                <div class="card rounded-theme-xl p-6 h-full flex flex-col gap-3">
+                    <div class="h-12 w-12 bg-primary/10 rounded-theme flex items-center justify-center">
+                        <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0 1 12 2.944a11.955 11.955 0 0 1-8.618 3.04A12.02 12.02 0 0 0 3 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-navy">Trademark & IPR</h3>
+                    <p class="text-base text-navy/60">Protect your brand and ideas.</p>
+                </div>
+            </div>
+            <!-- Service 4 -->
+            <div class="reveal reveal-delay-3">
+                <div class="card rounded-theme-xl p-6 h-full flex flex-col gap-3">
+                    <div class="h-12 w-12 bg-primary/10 rounded-theme flex items-center justify-center">
+                        <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-navy">Compliance & Tax</h3>
+                    <p class="text-base text-navy/60">Annual returns and audit support.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PRICING SECTION ===== -->
+<section id="pricing" class="relative py-20 w-full z-10">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col gap-6">
+        <div class="flex flex-col md:flex-row gap-3 md:gap-16 md:items-end mb-2">
+            <div class="w-full md:w-3/5 flex flex-col gap-3">
+                <h2 class="reveal text-4xl sm:text-5xl md:text-6xl font-medium text-navy">Transparent Pricing</h2>
+                <p class="reveal reveal-delay-1 text-lg text-navy/60">Pick the right plan for your business journey.</p>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+            <!-- Plan 1 -->
+            <div class="reveal">
+                <div class="card rounded-theme-xl overflow-hidden h-full flex flex-col">
+                    <div class="bg-navy text-white p-6 flex flex-col gap-1">
+                        <span class="text-sm font-medium text-white/60">Basic</span>
+                        <div class="flex gap-2 mt-1">
+                            <span class="text-xs bg-white/10 px-2 py-0.5 rounded-full">No Hidden Fees</span>
+                            <span class="text-xs bg-white/10 px-2 py-0.5 rounded-full">All-Inclusive</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="mb-4">
+                            <span class="text-4xl font-bold text-navy">₹1,499</span>
+                            <p class="text-sm text-navy/50 mt-1">For Sole Proprietorships</p>
+                        </div>
+                        <a href="#contact" class="btn-outline rounded-theme text-center py-3 text-sm font-semibold mb-6">Get Started</a>
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-center gap-3">
+                                <div class="h-5 w-5 bg-primary/10 rounded-md flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-sm text-navy/70">Business PAN</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="h-5 w-5 bg-primary/10 rounded-md flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-sm text-navy/70">GST Registration</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="h-5 w-5 bg-primary/10 rounded-md flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-sm text-navy/70">MSME/Udyam</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Plan 2 (Popular) -->
+            <div class="reveal reveal-delay-1">
+                <div class="card rounded-theme-xl overflow-hidden h-full flex flex-col ring-2 ring-primary">
+                    <div class="bg-navy text-white p-6 flex flex-col gap-1 relative">
+                        <div class="absolute top-3 right-3 bg-primary text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full">Most Popular</div>
+                        <span class="text-sm font-medium text-white/60">Standard</span>
+                        <div class="flex gap-2 mt-1">
+                            <span class="text-xs bg-white/10 px-2 py-0.5 rounded-full">No Hidden Fees</span>
+                            <span class="text-xs bg-white/10 px-2 py-0.5 rounded-full">All-Inclusive</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="mb-4">
+                            <span class="text-4xl font-bold text-navy">₹1,999</span>
+                            <p class="text-sm text-navy/50 mt-1">For Private Limited Companies</p>
+                        </div>
+                        <a href="#contact" class="btn-primary rounded-theme text-center py-3 text-sm font-semibold mb-6">Claim Consultation</a>
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-center gap-3">
+                                <div class="h-5 w-5 bg-primary/10 rounded-md flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-sm text-navy/70">COI Drafting</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="h-5 w-5 bg-primary/10 rounded-md flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-sm text-navy/70">GST Included</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="h-5 w-5 bg-primary/10 rounded-md flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-sm text-navy/70">Dedicated Expert</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Plan 3 -->
+            <div class="reveal reveal-delay-2">
+                <div class="card rounded-theme-xl overflow-hidden h-full flex flex-col">
+                    <div class="bg-navy text-white p-6 flex flex-col gap-1">
+                        <span class="text-sm font-medium text-white/60">Pro</span>
+                        <div class="flex gap-2 mt-1">
+                            <span class="text-xs bg-white/10 px-2 py-0.5 rounded-full">No Hidden Fees</span>
+                            <span class="text-xs bg-white/10 px-2 py-0.5 rounded-full">All-Inclusive</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="mb-4">
+                            <span class="text-4xl font-bold text-navy">₹1,999</span>
+                            <p class="text-sm text-navy/50 mt-1">For LLP Professional firms</p>
+                        </div>
+                        <a href="#contact" class="btn-outline rounded-theme text-center py-3 text-sm font-semibold mb-6">Get Started</a>
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-center gap-3">
+                                <div class="h-5 w-5 bg-primary/10 rounded-md flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-sm text-navy/70">LLP Agreement</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="h-5 w-5 bg-primary/10 rounded-md flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-sm text-navy/70">PAN & TAN</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="h-5 w-5 bg-primary/10 rounded-md flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3 h-3 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span class="text-sm text-navy/70">Expert Support</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="testimonials" class="relative py-20 w-full z-10">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col gap-6">
+        <div class="flex flex-col md:flex-row gap-3 md:gap-16 md:items-end mb-2">
+            <div class="w-full md:w-3/5 flex flex-col gap-3">
+                <h2 class="reveal text-4xl sm:text-5xl md:text-6xl font-medium text-navy">Testimonials</h2>
+                <p class="reveal reveal-delay-1 text-lg text-navy/60">Client Reviews</p>
+            </div>
+        </div>
+        <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="card rounded-theme-xl p-6 flex flex-col gap-4">
+                <div class="flex gap-1 text-primary text-lg">★★★★★</div>
+                <p class="text-base text-navy/70">"THE GULLFAXI made our company registration incredibly smooth. The team was professional and responsive throughout."</p>
+                <div class="flex items-center gap-3 mt-auto pt-4 border-t border-slate-100">
+                    <div class="h-10 w-10 bg-primary/10 rounded-full flex items-center justify-center text-primary font-bold">R</div>
+                    <div><p class="font-semibold text-navy text-sm">Rajesh Kumar</p><p class="text-xs text-navy/50">CEO, TechStart Pvt Ltd</p></div>
+                </div>
+            </div>
+            <div class="card rounded-theme-xl p-6 flex flex-col gap-4">
+                <div class="flex gap-1 text-primary text-lg">★★★★★</div>
+                <p class="text-base text-navy/70">"Excellent GST registration service. Everything was handled efficiently and we received our certificate on time."</p>
+                <div class="flex items-center gap-3 mt-auto pt-4 border-t border-slate-100">
+                    <div class="h-10 w-10 bg-primary/10 rounded-full flex items-center justify-center text-primary font-bold">P</div>
+                    <div><p class="font-semibold text-navy text-sm">Priya Sharma</p><p class="text-xs text-navy/50">Founder, DesignHub</p></div>
+                </div>
+            </div>
+            <div class="card rounded-theme-xl p-6 flex flex-col gap-4">
+                <div class="flex gap-1 text-primary text-lg">★★★★★</div>
+                <p class="text-base text-navy/70">"The trademark registration process was seamless. Highly recommend their IPR services for brand protection."</p>
+                <div class="flex items-center gap-3 mt-auto pt-4 border-t border-slate-100">
+                    <div class="h-10 w-10 bg-primary/10 rounded-full flex items-center justify-center text-primary font-bold">A</div>
+                    <div><p class="font-semibold text-navy text-sm">Amit Patel</p><p class="text-xs text-navy/50">Director, InnovateCo LLP</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CONTACT SECTION ===== -->
+<section id="contact" class="relative py-24 w-full z-10 bg-slate-50/50">
+    <div class="max-w-3xl mx-auto px-6 flex flex-col items-center">
+        <form id="contactForm" class="reveal w-full bg-white rounded-3xl p-8 md:p-12 flex flex-col gap-8 shadow-[0_20px_40px_-15px_rgba(0,0,0,0.05)] border border-slate-100 relative overflow-hidden">
+            <!-- Premium glowing orb background accent inside form -->
+            <div class="absolute top-0 right-0 -mr-20 -mt-20 w-72 h-72 bg-gradient-to-bl from-orange-400/10 to-transparent rounded-full blur-3xl pointer-events-none"></div>
+
+            <!-- Form Headers -->
+            <div class="flex flex-col items-center text-center mb-2 relative z-10">
+                <h2 class="text-3xl sm:text-4xl font-semibold text-navy mb-3 tracking-tight">Get in touch</h2>
+                <p class="text-[17px] text-navy/60">We would like to hear from you.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 relative z-10">
+                <!-- Name -->
+                <div class="flex flex-col gap-2.5">
+                    <label for="name" class="font-semibold text-navy/80 uppercase tracking-wider text-[11px]">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="John Doe" 
+                           class="w-full px-5 py-4 bg-slate-50/80 rounded-2xl border border-slate-200 focus:bg-white focus:border-primary focus:ring-4 focus:ring-primary/10 outline-none transition-all duration-300 text-[15px] text-navy placeholder:text-navy/40 shadow-sm">
+                </div>
+                <!-- Phone -->
+                <div class="flex flex-col gap-2.5">
+                    <label for="phone" class="font-semibold text-navy/80 uppercase tracking-wider text-[11px]">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+91 9876543210" 
+                           class="w-full px-5 py-4 bg-slate-50/80 rounded-2xl border border-slate-200 focus:bg-white focus:border-primary focus:ring-4 focus:ring-primary/10 outline-none transition-all duration-300 text-[15px] text-navy placeholder:text-navy/40 shadow-sm">
+                </div>
+            </div>
+            
+            <!-- Email -->
+            <div class="flex flex-col gap-2.5 relative z-10">
+                <label for="email" class="font-semibold text-navy/80 uppercase tracking-wider text-[11px]">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="john@example.com" 
+                       class="w-full px-5 py-4 bg-slate-50/80 rounded-2xl border border-slate-200 focus:bg-white focus:border-primary focus:ring-4 focus:ring-primary/10 outline-none transition-all duration-300 text-[15px] text-navy placeholder:text-navy/40 shadow-sm">
+            </div>
+            
+            <!-- Submit Button -->
+            <button type="submit" class="w-full bg-gradient-to-r from-primary to-orange-500 hover:to-orange-600 rounded-2xl px-8 py-5 text-lg font-bold text-white mt-4 shadow-lg shadow-orange-500/25 hover:shadow-orange-500/40 hover:-translate-y-0.5 transition-all duration-300 flex items-center justify-center gap-2 relative z-10 group">
+                Send Message
+                <svg class="w-5 h-5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5l6 6m0 0l-6 6m6-6H3" /></svg>
+            </button>
+        </form>
+    </div>
+</section>
+
+<!-- ===== FAQ SECTION ===== -->
+<section id="faq" class="relative py-20 w-full z-10">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col gap-6">
+        <div class="flex flex-col md:flex-row gap-3 md:gap-16 md:items-end mb-2">
+            <div class="w-full md:w-3/5 flex flex-col gap-3">
+                <h2 class="reveal text-4xl sm:text-5xl md:text-6xl font-medium text-navy">Frequently Asked Questions</h2>
+                <p class="reveal reveal-delay-1 text-lg text-navy/60">Common questions about business registration and compliance.</p>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- FAQ 1 -->
+            <div class="reveal">
+                <div class="faq-item card rounded-theme-xl p-6 cursor-pointer select-none" onclick="toggleFaq(this)">
+                    <div class="flex items-center justify-between gap-4">
+                        <h3 class="text-base font-medium text-navy">How long does registration take?</h3>
+                        <div class="h-8 w-8 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                            <svg class="faq-icon w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="text-navy/60 text-sm pt-4 leading-relaxed">Typically 7-10 days.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 2 -->
+            <div class="reveal reveal-delay-1">
+                <div class="faq-item card rounded-theme-xl p-6 cursor-pointer select-none" onclick="toggleFaq(this)">
+                    <div class="flex items-center justify-between gap-4">
+                        <h3 class="text-base font-medium text-navy">Can I use home address?</h3>
+                        <div class="h-8 w-8 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                            <svg class="faq-icon w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="text-navy/60 text-sm pt-4 leading-relaxed">Yes, for most business structures.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 3 -->
+            <div class="reveal reveal-delay-2">
+                <div class="faq-item card rounded-theme-xl p-6 cursor-pointer select-none" onclick="toggleFaq(this)">
+                    <div class="flex items-center justify-between gap-4">
+                        <h3 class="text-base font-medium text-navy">Is GST registration mandatory?</h3>
+                        <div class="h-8 w-8 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                            <svg class="faq-icon w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="text-navy/60 text-sm pt-4 leading-relaxed">Yes, for businesses exceeding turnover thresholds.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="footer" class="w-full mt-20 bg-primary text-white relative z-10 overflow-hidden" style="border-radius: 2rem 2rem 0 0;">
+    <div class="max-w-6xl mx-auto px-6 py-16 md:py-24 flex flex-col gap-10 md:gap-20 relative z-10">
+        <!-- Giant THE GULLFAXI Watermark -->
+        <div class="reveal w-full">
+            <h1 class="text-white font-medium whitespace-nowrap leading-none text-center" style="font-size: clamp(3rem, 10vw, 8rem);">
+                THE GULLFAXI
+            </h1>
+        </div>
+
+        <!-- Footer Links - 3 Columns -->
+        <div class="reveal w-full flex flex-col md:flex-row gap-8 md:gap-0 md:justify-between">
+            <!-- Column 1 -->
+            <div class="flex flex-col gap-4">
+                <a href="#" class="flex items-center gap-2 text-base text-white/90 hover:text-white transition-colors link-underline w-fit font-medium">
+                    <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+                    About Us
+                </a>
+                <a href="#" class="flex items-center gap-2 text-base text-white/90 hover:text-white transition-colors link-underline w-fit font-medium">
+                    <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+                    Contact
+                </a>
+            </div>
+            <!-- Column 2 -->
+            <div class="flex flex-col gap-4">
+                <a href="#" class="flex items-center gap-2 text-base text-white/90 hover:text-white transition-colors link-underline w-fit font-medium">
+                    <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+                    GST Registration
+                </a>
+                <a href="#" class="flex items-center gap-2 text-base text-white/90 hover:text-white transition-colors link-underline w-fit font-medium">
+                    <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+                    Company Reg
+                </a>
+            </div>
+            <!-- Column 3 -->
+            <div class="flex flex-col gap-4">
+                <a href="#" class="flex items-center gap-2 text-base text-white/90 hover:text-white transition-colors link-underline w-fit font-medium">
+                    <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+                    Privacy Policy
+                </a>
+                <a href="#" class="flex items-center gap-2 text-base text-white/90 hover:text-white transition-colors link-underline w-fit font-medium">
+                    <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+                    Disclaimer
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- ===== AI CHAT WIDGET ===== -->
+<!-- Chat Window (Hidden by default) -->
+<div id="chatWindow" class="fixed bottom-24 right-6 w-[360px] max-w-[calc(100vw-3rem)] bg-white/95 backdrop-blur-xl rounded-2xl shadow-[0_20px_40px_-15px_rgba(255,162,41,0.2),0_0_20px_rgba(0,0,0,0.05)] border border-white overflow-hidden z-[100] opacity-0 pointer-events-none">
+    <!-- Header -->
+    <div class="bg-gradient-to-r from-primary to-orange-500 p-4 pt-5 pb-5 flex items-center justify-between text-white shadow-sm relative z-10">
+        <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center border border-white/20 shadow-inner">
+                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.792 0-5.484-.453-8.135-1.33-1.717-.293-2.3-2.379-1.067-3.61L5 14.5" /></svg>
+            </div>
+            <div>
+                <h3 class="font-semibold text-sm tracking-wide">THE GULLFAXI AI</h3>
+                <p class="text-[11px] text-white/90 font-medium">Online & Ready to help</p>
+            </div>
+        </div>
+        <button id="closeChatBtn" class="w-8 h-8 rounded-full flex items-center justify-center text-white/80 hover:text-white hover:bg-white/10 transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+    </div>
+    
+    <!-- Messages Area -->
+    <div id="chatMessages" class="h-[360px] overflow-y-auto overflow-x-hidden p-5 flex flex-col gap-5 bg-[#F8FAFC]/60 scroll-smooth">
+        <!-- Messages will be injected here via JavaScript -->
+    </div>
+    
+    <!-- Input Area -->
+    <div class="p-3.5 border-t border-slate-100 bg-white/80 backdrop-blur flex items-center gap-2.5">
+        <input type="text" id="chatInput" placeholder="Type a message..." class="flex-1 bg-slate-100/70 border-none focus:bg-slate-100 focus:ring-1 focus:ring-primary/20 outline-none rounded-full px-4 py-2.5 text-[15px] text-navy placeholder:text-navy/40 transition-all">
+        <button id="chatSendBtn" class="w-10 h-10 bg-gradient-to-br from-primary to-orange-500 hover:to-orange-600 transition-all rounded-full flex items-center justify-center text-white flex-shrink-0 shadow-lg shadow-orange-500/20 hover:shadow-orange-500/40 hover:-translate-y-0.5">
+            <svg class="w-4.5 h-4.5 ml-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" /></svg>
+        </button>
+    </div>
+</div>
+
+<!-- Chat Widget Button -->
+<button id="chatToggleBtn" class="fixed bottom-6 right-6 w-14 h-14 bg-primary hover:bg-primary-dark shadow-xl hover:shadow-primary/30 transition-all hover:-translate-y-1 rounded-full z-[100] flex items-center justify-center text-white group">
+    <svg class="w-6 h-6 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" /></svg>
+</button>
+
+<!-- Toast Notification -->
+<div id="toast" class="fixed top-24 right-6 bg-white border-l-4 border-green-500 shadow-xl rounded-lg p-4 z-[110] transform translate-x-[120%] transition-transform duration-300 flex items-center gap-3 w-80">
+    <div class="w-8 h-8 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+        <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+    </div>
+    <div>
+        <h4 class="text-sm font-semibold text-navy">Success!</h4>
+        <p class="text-xs text-navy/60">Your submission is done. We'll contact you soon.</p>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>

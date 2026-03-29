@@ -1,0 +1,86 @@
+/* =============================================
+   RegisterKaro — Animations & Transitions
+   ============================================= */
+
+/* === NAVBAR SLIDE DOWN === */
+@keyframes navSlideDown { 
+    from { transform: translateY(calc(-100% - 3rem)); } 
+    to { transform: translateY(0); } 
+}
+
+@keyframes navExpand {
+    from { max-width: 22rem; }
+    to { max-width: 56rem; }
+}
+
+.nav-animate { 
+    animation: navSlideDown 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards; 
+}
+
+.nav-inner { 
+    animation: navExpand 1s cubic-bezier(0.4, 0, 0.2, 1) 0.4s forwards; 
+    max-width: 22rem; 
+}
+
+/* === NAV LINK STAGGER FADE-IN === */
+@keyframes navLinkFadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.nav-link { 
+    opacity: 0; 
+    animation: navLinkFadeIn 0.7s ease-out forwards; 
+}
+.nav-link:nth-child(1) { animation-delay: 0.9s; }
+.nav-link:nth-child(2) { animation-delay: 1.02s; }
+.nav-link:nth-child(3) { animation-delay: 1.14s; }
+.nav-link:nth-child(4) { animation-delay: 1.26s; }
+
+/* === SCROLL REVEAL === */
+.reveal { 
+    opacity: 0; 
+    transform: translateY(24px); 
+    transition: opacity 0.8s ease, transform 0.8s ease; 
+}
+
+.reveal.visible { 
+    opacity: 1; 
+    transform: translateY(0); 
+}
+
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+
+/* === CHAT TYPING INDICATOR === */
+@keyframes typingBounce {
+  0%, 80%, 100% { transform: translateY(0); opacity: 0.5; }
+  40% { transform: translateY(-4px); opacity: 1; }
+}
+.typing-dot {
+  width: 5px; height: 5px; background: #CBD5E1; border-radius: 50%;
+  animation: typingBounce 1.4s infinite ease-in-out both;
+}
+.typing-dot:nth-child(1) { animation-delay: -0.32s; }
+.typing-dot:nth-child(2) { animation-delay: -0.16s; }
+
+/* === PREMIUM CHAT ANIMATIONS === */
+@keyframes chatWindowPopup {
+    0% { opacity: 0; transform: scale(0.95) translateY(20px); transform-origin: bottom right; }
+    100% { opacity: 1; transform: scale(1) translateY(0); transform-origin: bottom right; }
+}
+
+@keyframes chatMessageSlideUp {
+    0% { opacity: 0; transform: translateY(12px) scale(0.98); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.chat-window-open {
+    animation: chatWindowPopup 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.chat-message-animate {
+    opacity: 0;
+    animation: chatMessageSlideUp 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
